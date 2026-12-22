@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPortfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Yuqori menyu -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo"><b>&lt;/&gt;</b> Dev<span>Portfolio</span></a>
+      <nav class="menu" id="menu">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn outline small nav-btn">Contact Me</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bosh bo‘lim -->
+    <section class="hero" id="home">
+      <div class="container hero-text">
+        <p class="badge">Frontend Developer</p>
+        <h1>Hello, I’m a <span>Developer!</span></h1>
+        <p class="muted">I create modern and responsive websites using HTML, CSS and JavaScript.</p>
+        <div class="buttons">
+          <a href="#projects" class="btn">My Projects →</a>
+          <a href="#about" class="btn outline">About Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Men haqimda -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <h2>About Me</h2>
+          <p class="muted">Hi! I’m a beginner frontend developer who loves building simple and useful websites.</p>
+          <ul class="info">
+            <li><strong>Interests:</strong> web design, coding, technology</li>
+            <li><strong>Learning:</strong> HTML, CSS, JavaScript, Git</li>
+            <li><strong>Goal:</strong> to become a professional frontend developer</li>
+          </ul>
+          <!-- Havolalarni # o‘rniga yozing -->
+          <div class="socials">
+            <a href="#" data-empty>GitHub</a>
+            <a href="#" data-empty>Telegram</a>
+            <a href="#" data-empty>YouTube</a>
+            <a href="#" data-empty>Discord</a>
+          </div>
+        </div>
+        <!-- Profil rasmi: images/profile.jpg faylini qo‘shing -->
+        <div class="photo">
+          <span>Profile photo</span>
+          <img src="images/profile.jpg" alt="Profile photo" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- Ko‘nikmalar -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>My Skills</h2>
+        <div class="skills">
+          <article class="card skill"><i class="icon html">5</i><div><h3>HTML</h3><p>Structure &amp; content</p></div></article>
+          <article class="card skill"><i class="icon css">3</i><div><h3>CSS</h3><p>Design &amp; style</p></div></article>
+          <article class="card skill"><i class="icon js">JS</i><div><h3>JavaScript</h3><p>Interactivity</p></div></article>
+          <article class="card skill"><i class="icon code">&lt;/&gt;</i><div><h3>VS Code</h3><p>Code editor</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loyihalar: o‘zingiznikini qo‘shish uchun rasm, nom, matn va data-link ni almashtiring -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>My Projects</h2>
+        <p class="muted note">These are sample projects.</p>
+        <div class="projects">
+          <article class="card project">
+            <div class="thumb"><img src="images/project1.jpg" alt="Personal Website" onerror="this.remove()"></div>
+            <h3>Personal Website</h3>
+            <p>A simple website about myself.</p>
+            <button class="btn small" data-link="">View Project</button>
+          </article>
+          <article class="card project">
+            <div class="thumb"><img src="images/project2.jpg" alt="Calculator" onerror="this.remove()"></div>
+            <h3>Calculator</h3>
+            <p>A basic calculator made with JavaScript.</p>
+            <button class="btn small" data-link="">View Project</button>
+          </article>
+          <article class="card project">
+            <div class="thumb"><img src="images/project3.jpg" alt="Landing Page" onerror="this.remove()"></div>
+            <h3>Landing Page</h3>
+            <p>A responsive one-page website.</p>
+            <button class="btn small" data-link="">View Project</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aloqa -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div>
+          <h2>Contact</h2>
+          <p class="muted">Have a question? Write to me.</p>
+          <div class="socials">
+            <a href="#" data-empty>Telegram</a>
+            <a href="#" data-empty>GitHub</a>
+          </div>
+        </div>
+        <form class="card" id="form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Your message"></textarea>
+          <button type="submit" class="btn">Send</button>
+          <p id="result" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>DevPortfolio</strong>
+      <span>© <span id="year">2026</span> All rights reserved.</span>
+      <button class="btn outline small" id="top">Back to Top ↑</button>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

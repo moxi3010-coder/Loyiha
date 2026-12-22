@@ -1,0 +1,102 @@
+/* Asosiy ranglar */
+:root {
+  --bg: #111111;
+  --bg2: #1b1b1b;
+  --card: #222222;
+  --main: #8b5cf6;
+  --text: #ffffff;
+  --muted: #bbbbbb;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { background: var(--bg); color: var(--text); font: 16px/1.6 Poppins, Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.container { width: min(1180px, 92%); margin: auto; }
+.muted { color: var(--muted); }
+
+/* Header */
+.header { position: sticky; top: 0; z-index: 10; background: var(--bg2); border-bottom: 1px solid #2c2c2c; }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+.logo { font-size: 20px; font-weight: 700; }
+.logo b, .logo span { color: var(--main); }
+.menu { display: flex; gap: 40px; font-size: 15px; }
+.menu a { padding: 22px 4px; border-bottom: 3px solid transparent; }
+.menu a:hover, .menu a.active { color: var(--main); border-color: var(--main); }
+.burger { display: none; background: none; border: 0; color: var(--text); font-size: 28px; cursor: pointer; }
+
+/* Tugmalar */
+.btn { display: inline-block; padding: 12px 28px; border: 1px solid var(--main); border-radius: 30px; background: var(--main); color: var(--text); font: 600 15px Poppins, Arial, sans-serif; cursor: pointer; transition: 0.2s; }
+.btn:hover { background: #7c4ae8; transform: translateY(-2px); }
+.outline { background: transparent; }
+.small { padding: 8px 18px; font-size: 13px; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+/* Bosh bo‘lim */
+.hero { display: flex; align-items: center; min-height: 480px; padding: 48px 0; background: var(--bg) url("images/developer.jpg") right center / auto 100% no-repeat; border-bottom: 1px solid #2c2c2c; }
+.badge { display: inline-block; padding: 5px 16px; border-radius: 20px; background: var(--card); font-size: 14px; }
+.badge::before { content: "● "; color: #2ecc71; }
+h1 { margin: 16px 0; font-size: clamp(40px, 6vw, 70px); line-height: 1.05; }
+h1 span { display: block; color: var(--main); }
+h1 span::after { content: "|"; margin-left: 10px; font-weight: 400; animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.hero-text .muted { max-width: 400px; font-size: 18px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
+
+/* Umumiy bo‘limlar */
+.section { padding: 56px 0; border-bottom: 1px solid #222; }
+h2 { margin-bottom: 20px; font-size: 28px; }
+h2::before { content: ""; display: block; width: 34px; height: 4px; margin-bottom: 8px; background: var(--main); }
+.card { background: var(--card); border: 1px solid #2e2e2e; border-radius: 14px; box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+.about, .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.info { margin-top: 14px; color: var(--muted); }
+.info strong { color: var(--text); }
+.socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.socials a { padding: 8px 14px; border-radius: 10px; background: var(--card); font-size: 13px; transition: 0.2s; }
+.socials a:hover { background: var(--main); }
+.photo { position: relative; display: grid; place-items: center; height: 270px; overflow: hidden; border-radius: 14px; background: var(--card); border: 2px dashed #444; color: var(--muted); }
+.photo img { position: absolute; inset: 0; }
+
+/* Ko‘nikmalar va loyihalar */
+.skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.skill { display: flex; align-items: center; gap: 18px; padding: 20px; }
+.skill p, .project p { color: var(--muted); font-size: 13px; }
+.icon { display: grid; place-items: center; flex: 0 0 46px; height: 46px; border-radius: 8px; font-style: normal; font-weight: 700; font-size: 20px; }
+.html { background: #e44d26; }
+.css { background: #1572b6; }
+.js { background: #f7df1e; color: #111; }
+.code { background: var(--main); font-size: 15px; }
+.note { margin: -12px 0 20px; font-size: 14px; }
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.project { padding: 14px; }
+.thumb { aspect-ratio: 16 / 9; margin-bottom: 14px; overflow: hidden; border-radius: 10px; background: var(--bg2); }
+.project .btn { margin-top: 14px; }
+
+/* Forma */
+form { display: flex; flex-direction: column; gap: 8px; padding: 24px; }
+input, textarea { width: 100%; padding: 12px; border: 1px solid #383838; border-radius: 8px; background: var(--bg2); color: var(--text); font: inherit; resize: vertical; }
+form .btn { margin-top: 10px; }
+.error { color: #ff8080; }
+.info-msg { color: #facc15; }
+
+/* Footer */
+.footer { padding: 26px 0; background: var(--bg2); }
+.footer .container { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+
+/* Planshet */
+@media (max-width: 900px) {
+  .skills, .projects { grid-template-columns: repeat(2, 1fr); }
+  .about, .contact { grid-template-columns: 1fr; gap: 30px; }
+  .nav-btn { display: none; }
+  .burger { display: block; }
+  .menu { display: none; position: absolute; top: 70px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 10px 6%; background: var(--bg2); }
+  .menu.open { display: flex; }
+  .menu a { padding: 12px 0; border: 0; }
+  .hero { align-items: flex-start; padding-bottom: 260px; background-position: right bottom; background-size: auto 240px; }
+}
+
+/* Telefon */
+@media (max-width: 560px) {
+  .skills, .projects { grid-template-columns: 1fr; }
+}
